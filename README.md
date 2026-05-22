@@ -1,10 +1,8 @@
-# ☕ Dokumentasi Aplikasi Menu & Checkout Cafe
+# Dokumentasi Aplikasi Menu & Checkout Cafe
 
 Dokumentasi visual mengenai antarmuka dan alur pengguna (*user flow*) pada aplikasi pemesanan dan manajemen cafe.
 
----
-
-## 📱 Antarmuka Pengguna (User Interface)
+## Interface Pengguna (User Interface)
 
 | Halaman | Tampilan | Keterangan |
 | :--- | :---: | :--- |
@@ -15,7 +13,7 @@ Dokumentasi visual mengenai antarmuka dan alur pengguna (*user flow*) pada aplik
 
 ---
 
-## 🏢 Antarmuka Manajemen Restoran (Admin/Owner)
+## Interface Manajemen Restoran (Admin/Owner)
 
 | Halaman | Tampilan | Keterangan |
 | :--- | :---: | :--- |
