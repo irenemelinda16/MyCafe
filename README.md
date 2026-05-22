@@ -1,6 +1,6 @@
 # Dokumentasi Aplikasi Menu & Checkout Cafe
 
-Dokumentasi visual mengenai antarmuka dan alur pengguna (*user flow*) pada aplikasi pemesanan dan manajemen cafe.
+Dokumentasi visual mengenai interface dan alur pengguna (*user flow*) pada aplikasi pemesanan dan manajemen cafe.
 
 ## Interface Pengguna (User Interface)
 
