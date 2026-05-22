@@ -1,0 +1,42 @@
+name: Bersihkan Riwayat Commit
+
+on:
+  workflow_dispatch: # Fitur ini agar tombol "Run" muncul di GitHub
+
+jobs:
+  reset-history:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # Ambil semua riwayat untuk dihapus
+
+      - name: Reset Git History ke 1 Commit
+        run: |
+          # Konfigurasi nama samaran untuk commit baru
+          git config --global user.name "Cafe Admin Bot"
+          git config --global user.email "admin-bot@users.noreply.github.com"
+          
+          # 1. Buat branch baru yang kosong dari riwayat
+          git checkout --orphan latest_branch
+          
+          # 2. Masukkan semua file proyek saat ini
+          git add -A
+          
+          # 3. Buat commit pertama yang bersih
+          git commit -m "Initial commit (Riwayat dibersihkan)"
+          
+          # 4. Hapus branch utama yang lama (misal: main atau master)
+          # Kita cek apakah branch utamamu bernama 'main' atau 'master'
+          git branch -D ${{ github.event.repository.default_branch }}
+          
+          # 5. Ubah nama branch baru menjadi nama branch utamamu kembali
+          git branch -m ${{ github.event.repository.default_branch }}
+
+      - name: Push Paksa ke GitHub
+        uses: ad-m/github-push-action@master
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          branch: ${{ github.event.repository.default_branch }}
+          force: true # Push paksa untuk menimpa riwayat lama
