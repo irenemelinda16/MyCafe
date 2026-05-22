@@ -1,6 +1,7 @@
 **DOKUMENTASI APLIKASI MENU DAN CHECKOUT CAFE**
 1. **HOMEPAGE**
-   <img width="720" height="1600" alt="WhatsApp Image 2026-05-22 at 15 37 40 (1)" src="https://github.com/user-attachments/assets/834d3b2c-020d-4745-a833-677ce8ee6718" />
+   <img width="720" height="1600" alt="WhatsApp Image 2026-05-22 at 15 37 40 (2)" src="https://github.com/user-attachments/assets/ed8620ee-29f4-42fc-921d-f8193afe74e5" />
+
 2. **MENU PAGE**
    <img width="720" height="1600" alt="WhatsApp Image 2026-05-22 at 15 37 40 (1)" src="https://github.com/user-attachments/assets/61259ffe-73c5-4696-9024-39a05574532a" />
 3. **DETAIL MENU PAGE**
